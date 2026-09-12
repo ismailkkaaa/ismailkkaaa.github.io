@@ -55,6 +55,19 @@ body {
   color: var(--color-charcoal);
 }
 
+/* Accessible hidden text for screen readers & AEO */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
 /* --- Global Textures & Noise --- */
 #portfolio-app {
   position: relative;
@@ -733,6 +746,81 @@ body {
   padding: 0.5rem;
 }
 
+/* About Details: Education & Technologies */
+.about-details-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.2rem;
+  margin-top: 3.5rem;
+  width: 100%;
+}
+
+.about-detail-card {
+  background-color: #ffffff;
+  padding: 1.6rem;
+  box-shadow: var(--shadow-polaroid);
+  border: 1px solid rgba(17, 17, 17, 0.04);
+  position: relative;
+}
+
+.detail-title {
+  font-size: 1.7rem;
+  color: var(--color-ink);
+  margin-bottom: 0.75rem;
+  line-height: 1.2;
+}
+
+.entry-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.entry-name {
+  font-family: var(--font-sans);
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--color-charcoal);
+}
+
+.entry-badge {
+  font-family: var(--font-handwriting);
+  font-size: 1.3rem;
+  color: var(--color-ink);
+}
+
+.entry-desc {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--color-muted);
+}
+
+.tools-subheading {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--color-charcoal);
+  margin-bottom: 0.4rem;
+}
+
+.tools-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.tech-chip {
+  font-size: 0.78rem;
+  font-family: var(--font-sans);
+  background-color: rgba(17, 17, 17, 0.04);
+  color: var(--color-charcoal);
+  padding: 0.25rem 0.6rem;
+  border-radius: 4px;
+  border: 1px solid rgba(17, 17, 17, 0.08);
+}
+
 /* --- 4. PROJECTS SECTION --- */
 .projects-section {
   padding-top: 7rem;
@@ -785,6 +873,7 @@ body {
 .project-card {
   width: 100%;
   cursor: pointer;
+  padding-bottom: 1.5rem;
   --rotation-base: 0deg;
   --rotation-hover: 0deg;
   transform: rotate(var(--rotation-base));
@@ -795,6 +884,56 @@ body {
   transform: scale(1.03) rotate(var(--rotation-hover, 0deg)) !important;
   box-shadow: var(--shadow-polaroid-hover);
   z-index: 30;
+}
+
+.project-card .polaroid-caption-wrapper {
+  position: relative;
+  bottom: auto;
+  left: auto;
+  width: 100%;
+  padding-top: 0.75rem;
+  text-align: center;
+}
+
+.project-card .handwritten-caption {
+  display: block;
+  font-size: 1.85rem;
+  line-height: 1.2;
+}
+
+.project-card .project-category {
+  font-family: var(--font-handwriting);
+  font-size: 1.15rem;
+  color: var(--color-ink);
+  margin-top: 0.15rem;
+}
+
+.project-card .project-description {
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  color: var(--color-muted);
+  line-height: 1.4;
+  margin-top: 0.4rem;
+  padding: 0 0.5rem;
+}
+
+.project-card .project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.3rem;
+  margin-top: 0.6rem;
+  padding: 0 0.25rem;
+}
+
+.project-card .project-tag {
+  font-size: 0.72rem;
+  font-family: var(--font-sans);
+  background-color: rgba(45, 107, 255, 0.08);
+  color: var(--color-ink);
+  padding: 0.15rem 0.5rem;
+  border-radius: 9999px;
+  border: 1px solid rgba(45, 107, 255, 0.15);
 }
 
 /* --- 5. GALLERY SECTION --- */

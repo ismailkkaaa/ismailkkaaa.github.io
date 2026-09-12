@@ -30,15 +30,21 @@ function initProjects() {
   const heroImg = document.getElementById('hero-photo') as HTMLImageElement;
   if (heroImg) heroImg.setAttribute('data-src', '/assets/me/me.jpg');
 
-  const dreamsImg = document.getElementById('project-img-dreams') as HTMLImageElement;
-  const spotonImg = document.getElementById('project-img-spoton') as HTMLImageElement;
-  const downlyImg = document.getElementById('project-img-downly') as HTMLImageElement;
   const chatdeskImg = document.getElementById('project-img-chatdesk') as HTMLImageElement;
+  const liftlogImg = document.getElementById('project-img-liftlog') as HTMLImageElement;
+  const fileportalImg = document.getElementById('project-img-fileportal') as HTMLImageElement;
+  const whisperImg = document.getElementById('project-img-whisper') as HTMLImageElement;
+  const echoframeImg = document.getElementById('project-img-echoframe') as HTMLImageElement;
+  const dreamsImg = document.getElementById('project-img-dreams') as HTMLImageElement;
+  const downlyImg = document.getElementById('project-img-downly') as HTMLImageElement;
 
-  if (dreamsImg) dreamsImg.setAttribute('data-src', getWebMockupUrl('dreams creations.png'));
-  if (spotonImg) spotonImg.setAttribute('data-src', getWebMockupUrl('spoton.png'));
-  if (downlyImg) downlyImg.setAttribute('data-src', getWebMockupUrl('Downly.png'));
   if (chatdeskImg) chatdeskImg.setAttribute('data-src', getWebMockupUrl('chatdesk.png'));
+  if (liftlogImg) liftlogImg.setAttribute('data-src', 'https://images.unsplash.com/photo-1720962158883-b0f2021fb51e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwzfHxtaW5pbWFsJTIwd2ViJTIwZGVzaWduJTIwYXBwbGljYXRpb24lMjBVSXxlbnwxfHx8fDE3ODI4NDkzNzl8MA&ixlib=rb-4.1.0&q=80&w=1080');
+  if (fileportalImg) fileportalImg.setAttribute('data-src', getWebMockupUrl('spoton.png'));
+  if (whisperImg) whisperImg.setAttribute('data-src', 'https://images.unsplash.com/photo-1642132652860-603f4e3c19b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHw0fHxtaW5pbWFsJTIwd2ViJTIwZGVzaWduJTIwYXBwbGljYXRpb24lMjBVSXxlbnwxfHx8fDE3ODI4NDkzNzl8MA&ixlib=rb-4.1.0&q=80&w=1080');
+  if (echoframeImg) echoframeImg.setAttribute('data-src', 'https://images.unsplash.com/photo-1634084462412-b54873c0a56d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwyfHxtaW5pbWFsJTIwd2ViJTIwZGVzaWduJTIwYXBwbGljYXRpb24lMjBVSXxlbnwxfHx8fDE3ODI4NDkzNzl8MA&ixlib=rb-4.1.0&q=80&w=1080');
+  if (dreamsImg) dreamsImg.setAttribute('data-src', getWebMockupUrl('dreams creations.png'));
+  if (downlyImg) downlyImg.setAttribute('data-src', getWebMockupUrl('Downly.png'));
 }
 
 /**

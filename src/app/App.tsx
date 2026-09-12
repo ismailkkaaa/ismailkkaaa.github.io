@@ -98,7 +98,7 @@ const CoverPage = () => (
         <motion.div whileHover={{ rotate: -4, scale: 1.02 }} className="inline-block p-4 border border-[#111111]/5 rounded bg-white shadow-sm transform -rotate-2 mb-16 relative">
            <Tape className="-top-4 left-1/2 -translate-x-1/2" />
            <p className="font-handwriting text-2xl text-[#2D6BFF]">Property of:</p>
-           <p className="font-sans font-bold text-xl mt-1 text-[#111111]">Albasith C A</p>
+           <p className="font-sans font-bold text-xl mt-1 text-[#111111]">Albasith C.A</p>
         </motion.div>
 
         <h1 className="text-[5rem] md:text-[10rem] font-sans font-bold tracking-tighter text-[#111111] leading-none mix-blend-multiply">ISMO</h1>
@@ -111,8 +111,8 @@ const CoverPage = () => (
         </div>
         
         <div className="mt-32">
-          <p className="font-sans text-xs uppercase tracking-[0.3em] text-[#7B7B7B]">Designed by</p>
-          <p className="font-sans font-medium text-[#111111] mt-2 text-sm tracking-widest">ALBASITH C A</p>
+          <p className="font-sans text-xs uppercase tracking-[0.3em] text-[#7B7B7B]">Designed &amp; Created by</p>
+          <p className="font-sans font-medium text-[#111111] mt-2 text-sm tracking-widest">ALBASITH C.A</p>
         </div>
       </motion.div>
     </section>
@@ -128,9 +128,9 @@ const HeroSection = () => (
             Hello.<br/>I'm Albasith.
           </h2>
           <div className="space-y-3 font-handwriting text-4xl text-[#2D6BFF]">
-            <p>Designer,</p>
-            <p>Developer,</p>
-            <p>Creative Problem Solver.</p>
+            <p>Multimedia Creator,</p>
+            <p>B.Voc Multimedia Student,</p>
+            <p>Creativity &amp; Technology.</p>
           </div>
           <div className="font-sans text-lg md:text-xl text-[#7B7B7B] max-w-md leading-relaxed bg-[#F7F3EA]/80">
             <p>Ideas begin as <Highlighter>sketches.</Highlighter></p>
@@ -148,9 +148,9 @@ const HeroSection = () => (
             <Tape className="-top-4 right-10 rotate-6" />
             <Tape className="-bottom-4 left-10 -rotate-3" />
             <div className="aspect-[4/4.5] bg-[#E5DFD1] relative overflow-hidden shadow-[inset_0_2px_6px_rgba(0,0,0,0.1)] border border-black/5">
-              <img src="https://images.unsplash.com/photo-1645055752527-873bf0d6c593?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxibGFjayUyMGFuZCUyMHdoaXRlJTIwZGVzaWduZXIlMjBza2V0Y2hpbmclMjBkZXNrfGVufDF8fHx8MTc4Mjg1MTIxOHww&ixlib=rb-4.1.0&q=80&w=1080" alt="Portrait" className="w-full h-full object-cover filter contrast-[1.1] brightness-[1.05]" />
+              <img src="/assets/me/me.jpg" alt="Albasith C.A - B.Voc Multimedia Student portrait" className="w-full h-full object-cover filter contrast-[1.1] brightness-[1.05]" />
             </div>
-            <p className="font-handwriting text-3xl text-center absolute bottom-6 left-0 w-full text-[#111111]/90">me, sketching.</p>
+            <p className="font-handwriting text-3xl text-center absolute bottom-6 left-0 w-full text-[#111111]/90">Albasith C.A</p>
           </div>
           <DrawnArrow className="absolute -top-16 -left-8 w-24 h-24 transform -scale-x-100 rotate-[60deg] z-30" path="M10,60 Q30,10 90,40" />
           <span className="absolute -top-24 -left-12 font-handwriting text-2xl text-[#2D6BFF] rotate-[-10deg] z-30 bg-[#F7F3EA]/60 px-2">This is me</span>
@@ -167,7 +167,7 @@ const AboutSection = () => (
         <div className="md:col-span-3 hidden md:block relative pt-24">
           <div className="font-handwriting text-2xl text-[#7B7B7B] rotate-[-2deg] space-y-12">
             <p className="relative bg-[#F7F3EA]/80 py-1">
-              <span className="text-[#2D6BFF]">*</span> Keep it simple.
+              <span className="text-[#2D6BFF]">*</span> Creative &amp; Technical.
               <DrawnArrow className="absolute -right-12 top-4 w-12 h-12" path="M0,0 Q20,10 40,-10" />
             </p>
             <p className="pl-4 rotate-[3deg] bg-[#F7F3EA]/80 py-1">Design is how it works.</p>
@@ -178,13 +178,16 @@ const AboutSection = () => (
           <h3 className="font-sans font-bold tracking-tighter text-5xl md:text-6xl mb-12 text-[#111111]">My approach.</h3>
           <div className="space-y-8 font-sans text-xl md:text-2xl text-[#111111] leading-relaxed max-w-2xl font-light">
             <p className="bg-[#F7F3EA]/60">
-              I believe that great design is not just about aesthetics, it's about solving complex problems with <Highlighter>simple, elegant solutions.</Highlighter>
+              Hi, I'm Albasith C A, a B.Voc Multimedia student and multidisciplinary creative from Kerala, passionate about building modern digital experiences that combine <Highlighter>creativity and technology.</Highlighter>
             </p>
             <p className="bg-[#F7F3EA]/60">
-              With a background blending <DrawnUnderline>graphic design</DrawnUnderline> and frontend development, I bridge the gap between imagination and execution.
+              I work across <DrawnUnderline>graphic design, branding, video editing, UI/UX design, web development, digital content creation, and multimedia production</DrawnUnderline>. I enjoy exploring different creative and technical areas rather than limiting myself to a single field.
+            </p>
+            <p className="bg-[#F7F3EA]/60">
+              Alongside creative design work, I develop web applications, automation tools, workflow systems, and digital products using Python, Flask, SQLite, HTML, CSS, and JavaScript.
             </p>
             <p className="text-[#7B7B7B] bg-[#F7F3EA]/60">
-              My journey started with a pencil and a sketchbook, drawing interfaces before I even knew what UX was. Today, I use modern tools to bring those sketches to life.
+              I'm currently pursuing B.Voc Multimedia while continuously learning, experimenting, and building projects across design, technology, and digital media.
             </p>
 
             <div className="mt-16 pt-8 relative inline-block">
@@ -193,7 +196,7 @@ const AboutSection = () => (
                 <motion.path d="M2,2 L98,4 L96,96 L4,98 Z M5,5 L95,6 L93,94 L6,95 Z" fill="none" stroke="currentColor" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round" initial={{ pathLength: 0 }} whileInView={{ pathLength: 1 }} viewport={{ once: true }} transition={{ duration: 1.2 }} />
               </svg>
               <div className="p-8 font-handwriting text-3xl md:text-4xl text-[#111111] text-center leading-tight bg-[#F7F3EA]/80">
-                "Mission: To design digital spaces that people actually want to spend time in."
+                "Multidisciplinary Multimedia Creator combining creativity and technology."
               </div>
             </div>
           </div>
@@ -205,10 +208,13 @@ const AboutSection = () => (
 
 const ProjectsSection = () => {
   const projects = [
-    { name: "Dreams Creation", img: "https://images.unsplash.com/photo-1760008486593-a85315610136?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtaW5pbWFsJTIwd2ViJTIwZGVzaWduJTIwYXBwbGljYXRpb24lMjBVSXxlbnwxfHx8fDE3ODI4NDkzNzl8MA&ixlib=rb-4.1.0&q=80&w=1080", rotate: -1.5, hoverRotate: -0.5, delay: 0 },
-    { name: "SpotOn Portal", img: "https://images.unsplash.com/photo-1634084462412-b54873c0a56d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwyfHxtaW5pbWFsJTIwd2ViJTIwZGVzaWduJTIwYXBwbGljYXRpb24lMjBVSXxlbnwxfHx8fDE3ODI4NDkzNzl8MA&ixlib=rb-4.1.0&q=80&w=1080", rotate: 1.2, hoverRotate: 2, delay: 0.1 },
-    { name: "LiftLog", img: "https://images.unsplash.com/photo-1720962158883-b0f2021fb51e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwzfHxtaW5pbWFsJTIwd2ViJTIwZGVzaWduJTIwYXBwbGljYXRpb24lMjBVSXxlbnwxfHx8fDE3ODI4NDkzNzl8MA&ixlib=rb-4.1.0&q=80&w=1080", rotate: -0.8, hoverRotate: -1.8, delay: 0.2 },
-    { name: "PixNova", img: "https://images.unsplash.com/photo-1642132652860-603f4e3c19b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHw0fHxtaW5pbWFsJTIwd2ViJTIwZGVzaWduJTIwYXBwbGljYXRpb24lMjBVSXxlbnwxfHx8fDE3ODI4NDkzNzl8MA&ixlib=rb-4.1.0&q=80&w=1080", rotate: 1.8, hoverRotate: 0.5, delay: 0.3 },
+    { name: "ChatDesk", category: "Web Application / CRM / Digital Product", desc: "WhatsApp Campaign CRM designed to manage and organize WhatsApp campaign workflows.", tags: ["Web Applications", "Digital Products", "Automation", "Python"], img: "/src/assets/web/chatdesk.png", rotate: -1.5, hoverRotate: -0.5, delay: 0 },
+    { name: "LiftLog", category: "Web Application / Productivity", desc: "Workout tracking platform for recording and managing fitness-related activities.", tags: ["Web Applications", "Responsive Web Design", "UI Design", "JavaScript"], img: "https://images.unsplash.com/photo-1720962158883-b0f2021fb51e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwzfHxtaW5pbWFsJTIwd2ViJTIwZGVzaWduJTIwYXBwbGljYXRpb24lMjBVSXxlbnwxfHx8fDE3ODI4NDkzNzl8MA&ixlib=rb-4.1.0&q=80&w=1080", rotate: 1.2, hoverRotate: 2, delay: 0.1 },
+    { name: "File Portal", category: "Web Application / File Management", desc: "Secure file management and sharing system.", tags: ["Web Applications", "Flask", "SQLite", "Python"], img: "/src/assets/web/spoton.png", rotate: -0.8, hoverRotate: -1.8, delay: 0.2 },
+    { name: "Whisper Chat", category: "Web Application / Real-Time Communication", desc: "Real-time messaging application.", tags: ["Web Applications", "Web Development", "JavaScript", "UI/UX"], img: "https://images.unsplash.com/photo-1642132652860-603f4e3c19b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHw0fHxtaW5pbWFsJTIwd2ViJTIwZGVzaWduJTIwYXBwbGljYXRpb24lMjBVSXxlbnwxfHx8fDE3ODI4NDkzNzl8MA&ixlib=rb-4.1.0&q=80&w=1080", rotate: 1.8, hoverRotate: 0.5, delay: 0.3 },
+    { name: "EchoFrame", category: "WebAR / Interactive Media", desc: "WebAR experience combining web technology and interactive digital media.", tags: ["Interactive Media", "Multimedia", "3D Design", "Emerging Technologies"], img: "https://images.unsplash.com/photo-1634084462412-b54873c0a56d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwyfHxtaW5pbWFsJTIwd2ViJTIwZGVzaWduJTIwYXBwbGljYXRpb24lMjBVSXxlbnwxfHx8fDE3ODI4NDkzNzl8MA&ixlib=rb-4.1.0&q=80&w=1080", rotate: -1.2, hoverRotate: -0.2, delay: 0.4 },
+    { name: "Dreams Creation", category: "E-Commerce / Web Development", desc: "E-commerce platform for online product and digital business experiences.", tags: ["Responsive Web Design", "UI/UX", "Web Development", "Digital Products"], img: "/src/assets/web/dreams creations.png", rotate: 1.5, hoverRotate: 2.2, delay: 0.5 },
+    { name: "Downly", category: "Web Application / Media Tool", desc: "Media downloading utility and web-based digital tool.", tags: ["Web Applications", "Digital Products", "Automation", "JavaScript"], img: "/src/assets/web/Downly.png", rotate: -0.5, hoverRotate: -1.5, delay: 0.6 },
   ];
 
   return (
@@ -227,12 +233,19 @@ const ProjectsSection = () => {
           {projects.map((project, i) => (
             <motion.div key={i} initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: "-50px" }} transition={{ duration: 0.6, delay: project.delay }} whileHover={{ scale: 1.03, rotate: project.hoverRotate, zIndex: 30 }} style={{ rotate: `${project.rotate}deg` }} className="group cursor-pointer relative">
               <Tape className="-top-3 left-1/2 -translate-x-1/2 w-20" />
-              <div className="bg-white p-4 pb-16 shadow-[0_15px_30px_rgba(0,0,0,0.08),0_1px_3px_rgba(0,0,0,0.04)] border border-[#111111]/5 transition-shadow duration-300 group-hover:shadow-[0_30px_60px_rgba(0,0,0,0.12)]">
+              <div className="bg-white p-4 pb-8 shadow-[0_15px_30px_rgba(0,0,0,0.08),0_1px_3px_rgba(0,0,0,0.04)] border border-[#111111]/5 transition-shadow duration-300 group-hover:shadow-[0_30px_60px_rgba(0,0,0,0.12)]">
                 <div className="aspect-[4/3] overflow-hidden bg-[#E5DFD1] shadow-[inset_0_2px_4px_rgba(0,0,0,0.05)] border border-black/5 relative">
                   <img src={project.img} alt={project.name} className="w-full h-full object-cover filter contrast-110 sepia-[0.05]" />
                 </div>
-                <div className="absolute bottom-5 left-0 w-full text-center">
-                  <span className="font-handwriting text-3xl text-[#111111]">{project.name}</span>
+                <div className="pt-4 text-center">
+                  <span className="font-handwriting text-3xl text-[#111111] block">{project.name}</span>
+                  <p className="font-handwriting text-lg text-[#2D6BFF] mt-1">{project.category}</p>
+                  <p className="font-sans text-xs text-[#7B7B7B] mt-2 px-2 leading-relaxed">{project.desc}</p>
+                  <div className="flex flex-wrap justify-center gap-1 mt-3">
+                    {project.tags.map((tag, tIndex) => (
+                      <span key={tIndex} className="text-[11px] font-sans bg-[#2D6BFF]/10 text-[#2D6BFF] px-2 py-0.5 rounded-full border border-[#2D6BFF]/20">{tag}</span>
+                    ))}
+                  </div>
                 </div>
               </div>
             </motion.div>
@@ -310,7 +323,7 @@ const ContactSection = () => (
         </div>
         <div className="text-right">
           <p className="font-handwriting text-5xl text-[#111111] transform -rotate-3 bg-[#F7F3EA]/80 pr-4">
-            Albasith C A
+            Albasith C.A
           </p>
         </div>
       </footer>
